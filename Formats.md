@@ -1,5 +1,5 @@
 
-## IRC Format
+## IRC
 ```
 [10:24:30] <@Zarlach> Hello
 [10:24:35] *Zarlach does a backflip
