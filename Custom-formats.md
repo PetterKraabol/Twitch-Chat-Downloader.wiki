@@ -1,0 +1,41 @@
+Adding custom formats is easily done in `settings.json` by creating a unique format name within `formats`. Twitch Chat Downloader comes with the custom format `default`.
+
+## Example
+Let's say we want to create a new custom format called "kappa". We want to make everyone say Kappa instead of their actual message and save it all to a unique file, categorized by channel names.
+
+```JSON
+"kappa": {
+  "comments": {
+    "format": "{created_at} {commenter[display_name]} Kappa",
+    "timestamp": "%X"
+  },
+  "output": {
+    "format": "{channel[display_name]}/{_id}.txt",
+    "timestamp": "%x"
+  }
+}
+```
+
+We run the Twitch Chat Downloader
+
+`python -v 211243935 --format kappa -output ~/Desktop/Twitch`
+
+and all of the messages are saved within `~/Desktop/Twitch/Sodapoppin/211243935.txt` and looks like this:
+
+```
+...
+12/21/17 00:17:54 the_monkaS_grill Kappa
+12/21/17 00:17:54 プッチパパ Kappa
+12/21/17 00:18:01 Greeen___ Kappa
+12/24/17 23:33:10 keshiny Kappa
+12/21/17 00:18:02 Catbuttholes Kappa
+...
+```
+
+*Notice how keshiny's comment was posted days after the others. They have left this message while watching the VOD. Read more about this feature [here](https://blog.twitch.tv/chat-on-videos-feature-expanding-to-all-videos-9d71167d8b52)*
+
+
+## Variables
+`{commenter[display_name]}` is a formatting syntax, interpreted my Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax. JSON response examples are shown in [docs/examples](https://github.com/PetterKraabol/Twitch-Chat-Downloader/tree/master/docs/examples).
+
+Comments are be formatted based on the Twitch API response for comments, whereas output directory and filename is based on the response for the video.
