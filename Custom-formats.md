@@ -30,7 +30,7 @@ We run the Twitch Chat Downloader
 12/21/17 00:18:02 Catbuttholes Kappa
 ```
 
-*Notice how keshiny's comment was posted days after the others. They have left this message while watching the VOD. Read more about this feature [here](https://blog.twitch.tv/chat-on-videos-feature-expanding-to-all-videos-9d71167d8b52)*
+*Notice how keshiny's comment was posted days after the other's. They have left this message while watching the VOD. Read more about this feature [here](https://blog.twitch.tv/chat-on-videos-feature-expanding-to-all-videos-9d71167d8b52)*
 
 
 ## Variables
