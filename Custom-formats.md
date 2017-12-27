@@ -6,12 +6,13 @@ Let's say we want to create a new custom format called "kappa". We want to make 
 ```JSON
 "kappa": {
   "comments": {
-    "format": "{created_at} {commenter[display_name]} Kappa",
-    "timestamp": "%x %X"
+    "format": "{timestamp[absolute]} {commenter[display_name]} Kappa",
+    "timestamp": {
+        "absolute": "%x %X"
+    }
   },
   "output": {
     "format": "{channel[display_name]}/{_id}.txt",
-    "timestamp": "%x"
   }
 }
 ```
@@ -36,6 +37,11 @@ We run the Twitch Chat Downloader
 ## Variables
 `{commenter[display_name]}` is a formatting syntax, interpreted my Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax. JSON response examples are shown in [docs/examples](https://github.com/PetterKraabol/Twitch-Chat-Downloader/tree/master/docs/examples).
 
-Timestamps use Python's datetime formatting. See [this table](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior) for formatting codes.
+Absolute timestamps use Python's datetime formatting. See [this table](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior) for formatting codes. Relative timestamps cannot be formatted, yet.
 
 Comments are be formatted based on the Twitch API response for comments, whereas output directory and filename is based on the response for the video.
+
+### Custom variables
+* `{timestamp[absolute]}` The date and time the comment was posted.
+* `{timestamp[relative]}` The time the comment was posted, relative to the beginning of the VOD.
+* `{commenter[irc_badge]}` IRC-like [badges](https://github.com/PetterKraabol/Twitch-Chat-Downloader/wiki/Formats#irc) for subscribers, moderators, staff, etc.
