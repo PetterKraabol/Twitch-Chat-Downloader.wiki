@@ -16,6 +16,18 @@
 | @      | Chat moderator  |
 | +      | Subscriber      |
 
+## JSON
+Raw JSON data directly from the Twitch API.
+
+```bash
+# zarlach/v212503931.json
+
+{
+    "video": {...},
+    "comments": [{...}]
+}
+```
+
 ## SRT Subtitles
 ```bash
 # zarlach/v212503931.srt
@@ -33,14 +45,26 @@ Zarlach: Kappa
 
 *Note that some messages will overlap.*
 
-## JSON
-Raw JSON data directly from the Twitch API.
+## SSA Subtitles
+[SSA subtitles](https://www.matroska.org/technical/specs/subtitles/ssa.html) can be customized in the settings file and edited with programs like [Aegisub](https://github.com/Aegisub/Aegisub).
 
 ```bash
-# zarlach/v212503931.json
+# zarlach/v212503931.ssa
 
-{
-    "video": {...},
-    "comments": [{...}]
-}
+[Script Info]
+Title: Happy New Year! Streaming @ my parents house, been a long time since i've streamed here, I hope their internet works. 
+ScriptType: v4.00
+Collisions: Normal
+PlayResY: 1024
+PlayDepth: 0
+Timer: 100,0000
+
+[V4 Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Default,Arial,20,65535,65535,65535,-2147483640,-1,0,1,3,0,2,30,30,30,0,0
+
+[Events]
+Format: Marked, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: Marked=0,0:00:15.98,0:00:17.98,Default,MoeAltorbeny,0000,0000,0000,,SAVED
+Dialogue: Marked=0,0:00:19.19,0:00:21.19,Default,ZedExhe,0000,0000,0000,,@hnl my dream is for you to notice me BibleThump
 ```
