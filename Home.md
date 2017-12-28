@@ -10,11 +10,12 @@ All arguments are optional. You will be prompted for input if necessary.
 | --------------- | ----------------------------------------------------- |
 | `-h` `--help`   | List all commands with descriptions                   |
 | `-v` `--video`  | Video ID                                              |
-| `--client-id`   | Twitch client ID                                      |
 | `-o` `--output` | Output directory. Default: `./output`                 |
 | `-f` `--format` | Output format. Default: `default`                     |
 | `-q` `--quiet`  | Suppress console output                               |
+| `--client-id`   | Twitch client ID                                      |
 | `--timezone`    | [Timezone name](https://stackoverflow.com/a/13867319) |
 | `--init`        | Initialize without downloading                        |
 | `--update`      | Update settings without downloading                   |
 | `--version`     | Settings version                                      |
+| `--formats`     | List available formats                                |
