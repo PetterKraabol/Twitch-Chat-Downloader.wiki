@@ -16,3 +16,4 @@ All arguments are optional. You will be prompted for input if necessary.
 | `--timezone`    | Timezone name                         |
 | `--init`        | Initialize without downloading        |
 | `--update`      | Update settings without downloading   |
+| `--version`     | Settings version                      |
