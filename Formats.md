@@ -10,7 +10,7 @@
 | Symbol | Description     |
 |--------|-----------------|
 | ~      | Broadcaster     |
-| !      | Twitch Staff    |
+| §      | Twitch Staff    |
 | &      | Admin           |
 | %      | Global moderator|
 | @      | Chat moderator  |
