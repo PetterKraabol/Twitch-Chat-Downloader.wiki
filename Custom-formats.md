@@ -35,7 +35,7 @@ We run the Twitch Chat Downloader
 
 
 ## Variables
-`{commenter[display_name]}` is a formatting syntax, interpreted my Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax. JSON response examples are shown in [docs/examples](https://github.com/PetterKraabol/Twitch-Chat-Downloader/tree/master/docs/examples).
+`{commenter[display_name]}` is a formatting syntax, interpreted by Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax. JSON response examples are shown in [docs/examples](https://github.com/PetterKraabol/Twitch-Chat-Downloader/tree/master/docs/examples).
 
 Comments are be formatted based on the Twitch API response for comments, whereas output directory and filename is based on the response for the video.
 
