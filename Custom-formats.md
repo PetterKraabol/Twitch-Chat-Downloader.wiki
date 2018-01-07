@@ -3,13 +3,16 @@ Adding custom formats is easily done in `settings.json` by creating a unique for
 ## Example
 Let's say we want to create a new custom format called "kappa". We want to make everyone say Kappa instead of their actual message and save it all to a unique file, categorized by channel names.
 
+We also want absolute timestamps, showing date, time and milliseconds with two digit precision.
+
 ```JSON
 "kappa": {
   "comments": {
     "format": "{timestamp[absolute]} {commenter[display_name]} Kappa",
     "timestamp": {
-        "absolute": "%x %X"
-    }
+        "absolute": "%x %X.%f"
+    },
+    "millisecond_precision": 2
   },
   "output": {
     "format": "{channel[display_name]}/{_id}.txt",
@@ -19,16 +22,16 @@ Let's say we want to create a new custom format called "kappa". We want to make 
 
 We run the Twitch Chat Downloader
 
-`python -v 211243935 --format kappa -output ~/Desktop/Twitch`
+`python app.py -v 211243935 --format kappa -output ~/Desktop/Twitch`
 
 ```bash
 # ~/Desktop/Twitch/Sodapoppin/211243935.txt
 
-12/21/17 00:17:54 the_monkaS_grill Kappa
-12/21/17 00:17:54 プッチパパ Kappa
-12/21/17 00:18:01 Greeen___ Kappa
-12/24/17 23:33:10 keshiny Kappa
-12/21/17 00:18:02 Catbuttholes Kappa
+12/21/17 00:17:54.67 the_monkaS_grill Kappa
+12/21/17 00:17:54.73 プッチパパ Kappa
+12/21/17 00:18:01.69 Greeen___ Kappa
+12/24/17 23:33:10.65 keshiny Kappa
+12/21/17 00:18:02.03 Catbuttholes Kappa
 ```
 
 *Notice how keshiny's comment was posted days after the other's. They have left this message while watching the VOD. Read more about this feature [here](https://blog.twitch.tv/chat-on-videos-feature-expanding-to-all-videos-9d71167d8b52).*
