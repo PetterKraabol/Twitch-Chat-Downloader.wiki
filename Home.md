@@ -14,8 +14,8 @@ All arguments are optional. You will be prompted for input if necessary.
 | `-f` `--format` | Output format. Default: `default`                     |
 | `-q` `--quiet`  | Suppress console output                               |
 | `--verbose`     | Verbose logging                                       |
-| `--init`        | Initialize without downloading                        |
-| `--update`      | Update settings without downloading                   |
+| `--init`        | Initialize script                                     |
+| `--update`      | Update settings                                       |
 | `--input`       | Read data from JSON file rather than the Twitch API   |
 | `--client-id`   | Twitch client ID                                      |
 | `--preview`     | Print chat lines                                      |
