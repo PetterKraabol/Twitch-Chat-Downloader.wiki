@@ -14,6 +14,7 @@ All arguments are optional. You will be prompted for input if necessary.
 | `-f` `--format` | Output format. Default: `default`                     |
 | `-q` `--quiet`  | Suppress console output                               |
 | `--client-id`   | Twitch client ID                                      |
+| `--preview`     | Print chat lines                                      |
 | `--timezone`    | [Timezone name](https://stackoverflow.com/a/13867319) |
 | `--init`        | Initialize without downloading                        |
 | `--update`      | Update settings without downloading                   |
