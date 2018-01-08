@@ -13,13 +13,28 @@ All arguments are optional. You will be prompted for input if necessary.
 | `-o` `--output` | Output directory. Default: `./output`                 |
 | `-f` `--format` | Output format. Default: `default`                     |
 | `-q` `--quiet`  | Suppress console output                               |
+| `--init`        | Initialize without downloading                        |
+| `--update`      | Update settings without downloading                   |
+| `--input`       | Read data from JSON file rather than the Twitch API   |
 | `--client-id`   | Twitch client ID                                      |
 | `--preview`     | Print chat lines                                      |
 | `--timezone`    | [Timezone name](https://stackoverflow.com/a/13867319) |
-| `--init`        | Initialize without downloading                        |
-| `--update`      | Update settings without downloading                   |
-| `--version`     | Settings version                                      |
 | `--formats`     | List available formats                                |
+| `--version`     | Settings version                                      |
+
+### Examples
+```bash
+python app.py
+```
+```bash
+python app.py -v 123456789
+```
+```bash
+python app.py --format irc --input ./output/zarlach/v123456789.json
+```
+```bash
+python app.py -v 123456789 --format all --timezone America/New_York --output ~/Downloads/Twitch
+```
 
 ### Notes
 * Twitch Chat Downloader uses Twitch API v5, which is to be removed in 2019. Example responses from the Twitch API for video and comments are found in `docs/examples`.
