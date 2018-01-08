@@ -1,3 +1,17 @@
+## Download all formats
+The `--format all` argument can be used to download all formats in one go. You may whitelist or blacklist format names by adding `"all": {..}` in the settings file, within `"formats": {...}`.
+
+```json
+"all": {
+    "whitelist": ["irc", "srt"]
+}
+```
+
+```json
+"all": {
+    "blacklist": ["kappa"]
+}
+```
 
 ## IRC
 ```bash
