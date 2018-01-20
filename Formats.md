@@ -69,16 +69,17 @@ Zarlach: Kappa
 Title: Happy New Year! Streaming @ my parents house, been a long time since i've streamed here, I hope their internet works. 
 ScriptType: v4.00
 Collisions: Normal
-PlayResY: 1024
+PlayResX: 1280
+PlayResY: 720
 PlayDepth: 0
 Timer: 100,0000
 
 [V4 Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Default,Arial,20,65535,65535,65535,-2147483640,-1,0,1,3,0,2,30,30,30,0,0
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, TertiaryColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, AlphaLevel, Encoding
+Style: Default,Arial,21,16777215,8793979,0,-2147483640,0,0,1,1.5,0,11,30,30,30,0,0
 
 [Events]
 Format: Marked, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: Marked=0,0:00:15.98,0:00:17.98,Default,MoeAltorbeny,0000,0000,0000,,SAVED
-Dialogue: Marked=0,0:00:19.19,0:00:21.19,Default,ZedExhe,0000,0000,0000,,@hnl my dream is for you to notice me BibleThump
+Dialogue: Marked=0,0:00:15.98,0:00:17.98,Default,MoeAltorbeny,0000,0000,0000,,{\c&H9ACD32&}MoeAltorbeny {\c&HFFFFFF&}SAVED
+Dialogue: Marked=0,0:00:19.19,0:00:21.19,Default,ZedExhe,0000,0000,0000,,{\c&H20E3F6&}ZedExhe {\c&HFFFFFF&}@hnl my dream is for you to notice me BibleThump
 ```
