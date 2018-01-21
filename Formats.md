@@ -83,3 +83,5 @@ Format: Marked, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: Marked=0,0:00:15.98,0:00:17.98,Default,MoeAltorbeny,0000,0000,0000,,{\c&H9ACD32&}MoeAltorbeny {\c&HFFFFFF&}SAVED
 Dialogue: Marked=0,0:00:19.19,0:00:21.19,Default,ZedExhe,0000,0000,0000,,{\c&H20E3F6&}ZedExhe {\c&HFFFFFF&}@hnl my dream is for you to notice me BibleThump
 ```
+
+`default_user_color` with the `ssa` format in `settings.json` can be set to either a hex color or `random` to specify a color for users who have not set their own.
