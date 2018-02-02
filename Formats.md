@@ -21,14 +21,17 @@ The `--format all` argument can be used to download all formats in one go. You m
 [10:24:35] *Zarlach backflips
 ```
 
-| Symbol | Description     |
-|--------|-----------------|
-| ~      | Broadcaster     |
-| §      | Twitch Staff    |
-| &      | Admin           |
-| %      | Global moderator|
-| @      | Chat moderator  |
-| +      | Subscriber      |
+| Symbol | Description           |
+|--------|-----------------------|
+| ~      | Broadcaster           |
+| &      | Twitch Staff          |
+| !      | Admin                 |
+| *      | Global moderator      |
+| @      | Chat moderator        |
+| %      | Subscriber            |
+| +      | Turbo/Premium (Prime) |
+
+*Badges can be customized in the settings file.*
 
 ## JSON
 Raw JSON data directly from the Twitch API.
