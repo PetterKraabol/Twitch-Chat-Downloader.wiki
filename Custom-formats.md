@@ -45,7 +45,7 @@ Comments are formatted based on the Twitch API response for comments, whereas ou
 ### Custom variables
 * `{timestamp[absolute]}` Date and time for when the comment or video was created.
 * `{timestamp[relative]}` The time the comment was posted, relative to the beginning of the video.*
-* `{commenter[irc_badge]}` IRC-like [badges](https://github.com/PetterKraabol/Twitch-Chat-Downloader/wiki/Formats#irc) for subscribers, moderators, staff, etc.*
+* `{commenter[badge]}` User badges for mods, subs, admins etc. These can be customized in the settings file, in the same way as the `irc` format.
 
 **Not available for output formatting*
 
