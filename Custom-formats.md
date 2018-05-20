@@ -44,10 +44,8 @@ Comments are formatted based on the Twitch API response for comments, whereas ou
 
 ### Custom variables
 * `{timestamp[absolute]}` Date and time for when the comment or video was created.
-* `{timestamp[relative]}` The time the comment was posted, relative to the beginning of the video.*
+* `{timestamp[relative]}` The time the comment was posted, relative to the beginning of the video.
 * `{commenter[badge]}` User badges for mods, subs, admins etc. These can be customized in the settings file, in the same way as the `irc` format.
-
-**Not available for output formatting*
 
 #### Notes
 * Absolute timestamps use Python's datetime formatting. See [this table](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior) for formatting codes.
