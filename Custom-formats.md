@@ -22,7 +22,7 @@ We also want absolute timestamps, showing date, time and milliseconds with two d
 
 We run the Twitch Chat Downloader
 
-`python app.py -v 211243935 --format kappa -output ~/Desktop/Twitch`
+`python app.py -v 211243935 --format kappa --output ~/Desktop/Twitch`
 
 ```bash
 # ~/Desktop/Twitch/Sodapoppin/211243935.txt
