@@ -1,3 +1,4 @@
+This page contains Twitch API response examples of a comment and video.
 
 ### Comment
 ```json
