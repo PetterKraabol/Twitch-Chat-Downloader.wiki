@@ -1,5 +1,5 @@
 ## Requirements
-Twitch Chat Downloader requires [Python 3.6 or newer](https://www.python.org/downloads/) and a [Twitch Client ID](https://dev.twitch.tv/dashboard/apps).
+Twitch Chat Downloader requires [Python 3.7 or newer](https://www.python.org/downloads/) and a [Twitch Client ID](https://dev.twitch.tv/dashboard/apps).
 
 ## Installation
 
