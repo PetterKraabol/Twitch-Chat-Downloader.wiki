@@ -1,7 +1,7 @@
 To update, simply run command below from your `Twitch-Chat-Downloader` directory.
 
 ```bash
-git pull && pip install -r requirements.txt && python app.py --update
+git pull && pip install --upgrade -r requirements.txt && python app.py --update
 ```
 
 ### Settings versioning
