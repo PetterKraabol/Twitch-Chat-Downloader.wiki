@@ -6,7 +6,20 @@ Twitch Chat Downloader requires [Python 3.7 or newer](https://www.python.org/dow
 To install Twitch Chat Downloader, run the following commands in your console.
 ```bash
 git clone https://github.com/PetterKraabol/Twitch-Chat-Downloader.git && cd Twitch-Chat-Downloader
+```
+
+Install requirements using pip
+```bash
 pip install -r requirements.txt
+```
+
+Alternatively, install requirements in a virtual environment using [Pipenv](https://github.com/pypa/pipenv)
+```
+pipenv install
+```
+
+Create config file with `--init`
+```bash
 python app.py --init
 ```
 
