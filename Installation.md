@@ -10,7 +10,7 @@ git clone https://github.com/PetterKraabol/Twitch-Chat-Downloader.git && cd Twit
 
 Install requirements using pip
 ```bash
-pip install -r requirements.txt
+pip install --user -r requirements.txt
 ```
 
 Alternatively, install requirements in a virtual environment using [Pipenv](https://github.com/pypa/pipenv)
