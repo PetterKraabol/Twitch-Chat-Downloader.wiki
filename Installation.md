@@ -14,11 +14,10 @@ python3 -m pip install tcd
 
 ## Usage
 ```bash
-python app.py --help
-python app.py
-python app.py -v 1234567
-python app.py -v 1234567 --format irc
-python app.py -v 1234567 --format my_format --timezone America/New_York -o ~/Downloads
+tcd
+tcd -v 1234567
+tcd -v 1234567 --format irc
+tcd -v 1234567 --format my_format --timezone America/New_York -o ~/Downloads
 ```
 
 The video ID is found in the URL, for example `twitch.tv/videos/1234567`
