@@ -15,17 +15,17 @@ We also want absolute timestamps, showing date, time and milliseconds with two d
     "millisecond_precision": 2
   },
   "output": {
-    "format": "{channel[display_name]}/{_id}.txt",
+    "format": "{id}.txt",
   }
 }
 ```
 
 We run the Twitch Chat Downloader
 
-`python app.py -v 211243935 --format kappa --output ~/Desktop/Twitch`
+`tcd -v 211243935 --format kappa --output ~/Desktop/Twitch`
 
 ```bash
-# ~/Desktop/Twitch/Sodapoppin/211243935.txt
+# ~/Desktop/Twitch/211243935.txt
 
 12/21/17 00:17:54.67 the_monkaS_grill Kappa
 12/21/17 00:17:54.73 プッチパパ Kappa
@@ -38,9 +38,9 @@ We run the Twitch Chat Downloader
 
 
 ## Variables
-`{commenter[display_name]}` is a formatting syntax, interpreted by Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax. JSON response examples are shown in [docs/examples](https://github.com/PetterKraabol/Twitch-Chat-Downloader/tree/master/docs/examples).
+`{commenter[display_name]}` is a formatting syntax, interpreted by Python. Twitch Chat Downloader converts JSON responses form the Twitch API into a Python dictionary. Any value in this dictionary can be referred to using this formatting syntax.
 
-Comments are formatted based on the Twitch API response for comments, whereas output directory and filename is based on the response for the video.
+Comments are formatted based on the Twitch API response for comments, whereas output directory and filename is based on video data.
 
 ### Custom variables
 * `{timestamp[absolute]}` Date and time for when the comment or video was created.
