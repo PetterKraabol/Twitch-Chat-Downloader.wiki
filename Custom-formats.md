@@ -1,4 +1,4 @@
-Adding custom formats is easily done in `settings.json` by creating a unique format name within `formats`. Twitch Chat Downloader comes with the custom format `default`.
+Adding custom formats is easily done in `settings.json`, located in `~/.config/tcd/` by default. Create a new entry within `"formats": {...}` with a unique format name.
 
 ## Example
 Let's say we want to create a new custom format called "kappa". We want to make everyone say Kappa instead of their actual message and save it all to a unique file, categorized by channel names.
@@ -34,7 +34,12 @@ We run the Twitch Chat Downloader
 12/21/17 00:18:02.03 Catbuttholes Kappa
 ```
 
-*Notice how keshiny's comment was posted days after the other's. They have left this message while watching the VOD. Read more about this feature [here](https://blog.twitch.tv/chat-on-videos-feature-expanding-to-all-videos-9d71167d8b52).*
+Notice how keshiny's comment was posted days after the other's. They have left this message while watching the VOD. These messages can be ignored with
+```json
+"comments": {
+    "ignore_new_comments": true
+}
+```
 
 
 ## Variables
