@@ -1,5 +1,5 @@
 ## Requirements
-Twitch Chat Downloader requires [Python 3.7 or newer](https://www.python.org/downloads/) and a [Twitch Client ID](https://glass.twitch.tv/console/apps).
+Twitch Chat Downloader requires [Python 3.7 or newer](https://www.python.org/downloads/) and a [Twitch Client ID](https://dev.twitch.tv/console/apps).
 
 ## Installation
 
@@ -8,10 +8,11 @@ pip install tcd
 ```
 
 ```bash
-# Alternative
+# If pip is not in your path
 python3 -m pip install tcd
 ```
 
+Non-Windows users should use `pip install --user tcd`
 ## Usage
 ```bash
 tcd
