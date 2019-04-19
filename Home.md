@@ -12,7 +12,7 @@ tcd
 tcd --video 123456789,234567891
 ```
 ```bash
-tcd --format irc --channel sodapoppin,lirik
+tcd --format irc,json --channel sodapoppin,lirik
 ```
 ```bash
 tcd -v 123456789 --format all --timezone America/New_York --output ~/Downloads/Twitch
