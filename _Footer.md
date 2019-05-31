@@ -1,2 +1,2 @@
 Built on [Twitch Python](https://github.com/PetterKraabol/Twitch-Python) | 
-Supported by open source licenses by [Jetbrains](https://www.jetbrains.com/?from=TwitchChatDownloader)
+Open source licenses by [JetBrains](https://www.jetbrains.com/?from=TwitchChatDownloader)
